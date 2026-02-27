@@ -1,5 +1,5 @@
 # Contact-Book-
-# This Contact Book App in Python allows users to add, update, delete, search, and display contacts using dictionary, tuple, and string. Names are stored as dictionary keys, while phone nümbers and emails are stored as tuples..
+# This Contact Book App in Python allows users to add, update, delete, search, and display contacts using dictionary, tuple, and string. Names are stored as dictionary keys, while phone nümbers are stored as tuples..
 
 contacts = {}
 
